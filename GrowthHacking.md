@@ -53,3 +53,6 @@ are there agencies that are expert in this type of community management (aka ast
 
 # wechat groups
 ways to search for wechat groups on "english" topic, so we can join them and promote
+
+# mechanical turk / fiverr.com 
+equivalent for things like review writing or CS
