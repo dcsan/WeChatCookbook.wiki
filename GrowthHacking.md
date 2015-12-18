@@ -48,8 +48,7 @@ for managing a content based OA (not a shop) wondering what tools are relevant?
 drip.im looks good, tho I hear weimob is the gorilla in the space.
 
 # forums
-guidelines or ideas for posting to forums about our app - spamming the QRCode maybe too obvious...
-are there agencies that are expert in this type of community management (aka astroturfing)
+guidelines or ideas for posting to forums about an app
 
 # wechat groups
 ways to search for wechat groups on "english" topic, so we can join them and promote
